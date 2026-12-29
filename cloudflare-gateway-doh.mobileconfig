@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>PayloadContent</key>
+    <array>
+      <dict>
+        <key>DNSSettings</key>
+        <dict>
+          <key>DNSProtocol</key>
+          <string>HTTPS</string>
+          <key>ServerURL</key>
+          <string>https://your-gateway-subdomain.cloudflare-gateway.com/dns-query</string>
+        </dict>
+        <key>PayloadDescription</key>
+        <string>Configures device to use Cloudflare Gateway DoH</string>
+        <key>PayloadDisplayName</key>
+        <string>Cloudflare Gateway DoH</string>
+        <key>PayloadIdentifier</key>
+        <string>com.cloudflare.gateway.dns.https</string>
+        <key>PayloadType</key>
+        <string>com.apple.dnsSettings.managed</string>
+        <key>PayloadUUID</key>
+        <string>E447ABBE-CBFC-4F95-8A32-8594419751D6</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>ProhibitDisablement</key>
+        <false />
+      </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Adds Cloudflare Gateway DoH as a secure DNS provider</string>
+    <key>PayloadDisplayName</key>
+    <string>Cloudflare Gateway DoH</string>
+    <key>PayloadIdentifier</key>
+    <string>com.cloudflare.gateway.dns</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false />
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>747F2CD5-24B3-4843-9782-2831DC1A279C</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+  </dict>
+</plist>
